@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprawdź, ile czasu dziennie pracujesz dla siebie!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sprawdź ile czasu dziennie pracujesz dla siebie!</h1>
+    <div id="workSummary" class="work-summary"></div>
+  </header>
+
+  <div class="bar-container">
+    <div id="indicator" class="indicator">⬇</div>
+    <div class="bar">
+      <div class="tax-time">3h 57m</div>
+      <div class="free-time">4h 3m</div>
+    </div>
+    <div class="transition" style="left: 49.3%;"></div>
+  </div>
+
+  <div class="bar-labels-under">
+    <span>Praca na państwo</span>
+    <span>Praca na siebie</span>
+  </div>
+
+<div class="time-labels">
+  <div class="time-control" style="flex-direction: column; align-items: center;">
+    <div style="display: flex; flex-direction: row; align-items: center; gap: 0.3rem;">
+      <input type="time" id="startTime" step="300" />
+      <div class="arrows">
+        <button class="up" data-target="startTime">▲</button>
+        <button class="down" data-target="startTime">▼</button>
+      </div>
+    </div>
+    <div class="label-caption">Start pracy</div>
+  </div>
+
+  <span id="midTime">11:57</span>
+
+  <div class="time-control" style="flex-direction: column; align-items: center;">
+    <div style="display: flex; flex-direction: row; align-items: center; gap: 0.3rem;">
+      <input type="time" id="endTime" step="300" />
+      <div class="arrows">
+        <button class="up" data-target="endTime">▲</button>
+        <button class="down" data-target="endTime">▼</button>
+      </div>
+    </div>
+    <div class="label-caption">Koniec pracy</div>
+  </div>
+</div>
+
+
+  <footer>
+    Dane na podstawie szacunków z Bimkal.pl, 2025<br />
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

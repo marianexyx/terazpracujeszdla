@@ -1,0 +1,144 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #007acc;
+}
+
+.bar-container {
+  margin-top: 2rem;
+  width: 90%;
+  max-width: 700px;
+  background: #ddd;
+  border-radius: 10px;
+  position: relative;
+  overflow: visible;
+}
+
+.bar {
+  height: 50px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.tax-time, .free-time {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  position: relative;
+}
+
+.tax-time {
+  background-color: #e74c3c;
+}
+
+.free-time {
+  background-color: #2ecc71;
+}
+
+.transition {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #000;
+  opacity: 0.7;
+}
+
+.indicator {
+  position: absolute;
+  top: -25px;
+  font-size: 1.5rem;
+  transition: left 0.5s ease;
+}
+
+.bar-labels-under {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 700px;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.bar-labels-under span {
+  width: 50%;
+  text-align: center;
+}
+
+.time-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  padding: 0 0.2rem;
+  max-width: 700px;
+  align-items: center;
+}
+
+.time-control {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.time-control input {
+  width: 5rem;
+  text-align: center;
+  padding: 0.2rem;
+}
+
+.arrows {
+  display: flex;
+  flex-direction: column;
+}
+
+.arrows button {
+  border: none;
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.work-summary {
+  margin-top: 0.7rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: center;
+  color: #333;
+  max-width: 90%;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #777;
+  text-align: center;
+}
+
+.label-caption {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: #555;
+  text-align: center;
+  width: 100%;
+}
